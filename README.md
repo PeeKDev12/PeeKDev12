@@ -1,5 +1,5 @@
 PeeKDev12.json
-json
+```json
 {
   "name": "Suppawish (Peekun)",
   "role": "Computer Engineering Student",
@@ -47,18 +47,14 @@ json
     "AudioVisualizer": "Real-time audio visualization",
     "AudioSourceDetector": "Audio source detection",
     "MentalMathPracticeProgram": "Java-based math practice"
-  },
-
-  "links": {
-    "github": "https://github.com/PeeKDev12",
-    "linkedin": "YOUR_LINKEDIN_URL"
   }
 }
+```
 
 tech_stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=dark" />
 </p>
 
 connect
