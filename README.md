@@ -12,7 +12,7 @@ json
     "Software Engineering"
   ],
 
-  "experience": {
+  "background": {
     "ai_ml": [
       "Audio Processing",
       "Deep Learning",
@@ -31,11 +31,10 @@ json
     "Cisco Ethical Hacker"
   ],
 
-  "currently_learning": [
+  "learning": [
     "Application Security",
     "Web Security",
-    "Penetration Testing",
-    "Secure Software Development"
+    "Penetration Testing"
   ],
 
   "open_to": [
@@ -44,24 +43,22 @@ json
     "Open Source"
   ],
 
-  "contact": {
+  "projects": {
+    "AudioVisualizer": "Real-time audio visualization",
+    "AudioSourceDetector": "Audio source detection",
+    "MentalMathPracticeProgram": "Java-based math practice"
+  },
+
+  "links": {
     "github": "https://github.com/PeeKDev12",
     "linkedin": "YOUR_LINKEDIN_URL"
   }
 }
 
-featured_projects
-Project	Description
-AudioVisualizer	Real-time audio visualization
-AudioSourceDetector	Audio source detection
-MentalMathPracticeProgram	Java-based math practice application
 tech_stack
 
-
 <p align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,fastapi,docker,git,github,vscode&theme=dark" />
-</a>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,git,github,vscode&theme=dark" />
 </p>
 
 connect
@@ -72,5 +69,5 @@ connect
 </p>
 
 <p align="center">
-<i>Building, learning, and securing things one commit at a time.</i>
+<sub>Building, learning, and securing things one commit at a time.</sub>
 </p>
