@@ -1,5 +1,9 @@
 Suppawish (Peekun) 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Computer+Engineering+Student;AI+Engineer+Intern;Exploring+Application+Security" />
+</p>
+
 Computer Engineering Student @ SIIT, Thammasat University
 AI Engineer Intern @ NECTEC
 
