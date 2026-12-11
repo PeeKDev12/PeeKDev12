@@ -1,57 +1,30 @@
-PeeKDev12.json
-```json
-{
-  "name": "Suppawish (Peekun)",
-  "role": "Computer Engineering Student",
-  "university": "SIIT, Thammasat University",
-  "currently": "AI Engineer Intern @ NECTEC",
+Suppawish (Peekun) 👋
 
-  "interests": [
-    "Cybersecurity",
-    "Machine Learning",
-    "Software Engineering"
-  ],
+Computer Engineering Student @ SIIT, Thammasat University
+AI Engineer Intern @ NECTEC
 
-  "background": {
-    "ai_ml": [
-      "Audio Processing",
-      "Deep Learning",
-      "Full-Stack Development"
-    ],
-    "research": "ML-based Concrete Delamination Detection",
-    "competitions": [
-      "Programming",
-      "Cybersecurity CTF",
-      "Robotics"
-    ]
-  },
+Interested in Cybersecurity · Machine Learning · Software Engineering
 
-  "certifications": [
-    "ISC2 Certified in Cybersecurity (CC) - Exam Passed",
-    "Cisco Ethical Hacker"
-  ],
+About Me
+🔬 ML-based research in Concrete Delamination Detection
+🎧 Experience in Audio Processing, Deep Learning & Full-Stack Development
+🏆 Programming, CTF & Robotics competitions
 
-  "open_to": [
-    "Summer 2027 Internships",
-    "Research Collaboration",
-    "Open Source"
-  ],
+Certifications
+ISC2 Certified in Cybersecurity (CC) — Exam Passed
+Cisco Ethical Hacker
 
-  "projects": {
-    "AudioVisualizer": "Real-time audio visualization",
-    "AudioSourceDetector": "Audio source detection",
-    "MentalMathPracticeProgram": "Java-based math practice"
-  }
-}
-```
-
-tech_stack
+Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,vite,tailwind,react,axios,fastapi,docker,nginx,sqlite,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,vite,tailwind,react,fastapi,docker,nginx,sqlite,git,github,vscode&theme=dark" />
 </p>
 
-connect
+Currently Open To
+
+Summer 2027 Internships · Research Collaboration
+
+Connect
 
 <p align="center">
 <a href="https://www.linkedin.com/in/suppawish-sinthaworn-78616039a/">LinkedIn</a> ·
