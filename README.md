@@ -5,13 +5,13 @@ AI Engineer Intern @ NECTEC
 
 Interested in Cybersecurity · Machine Learning · Software Engineering
 
-About Me
-ML-based research in Concrete Delamination Detection
-Experience in Audio Processing, Deep Learning & Full-Stack Development
+About Me <br>
+ML-based research in Concrete Delamination Detection<br>
+Experience in Audio Processing, Deep Learning & Full-Stack Development<br>
 Programming, CTF & Robotics competitions
 
-Certifications
-ISC2 Certified in Cybersecurity (CC) — Exam Passed
+Certifications<br>
+ISC2 Certified in Cybersecurity (CC) — Exam Passed<br>
 Cisco Ethical Hacker
 
 Tech Stack
