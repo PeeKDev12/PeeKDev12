@@ -7,7 +7,7 @@ PeeKDev12.json
   "currently": "AI Engineer Intern @ NECTEC",
 
   "interests": [
-    "Application Security",
+    "Cybersecurity",
     "Machine Learning",
     "Software Engineering"
   ],
@@ -31,12 +31,6 @@ PeeKDev12.json
     "Cisco Ethical Hacker"
   ],
 
-  "learning": [
-    "Application Security",
-    "Web Security",
-    "Penetration Testing"
-  ],
-
   "open_to": [
     "Summer 2027 Internships",
     "Research Collaboration",
@@ -54,7 +48,7 @@ PeeKDev12.json
 tech_stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,vite,tailwind,react,axios,fastapi,docker,nginx,sqlite,git,github,vscode&theme=dark" />
 </p>
 
 connect
